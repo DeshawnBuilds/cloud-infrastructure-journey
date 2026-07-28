@@ -1,0 +1,69 @@
+# GitHub and Netlify Setup Reflection
+
+## Date
+
+July 27, 2026
+
+## What I Completed
+
+Today I cleaned up my GitHub identity, changed my username to `DeshawnBuilds`, connected my professional profiles, created a public GitHub profile README, and built a structured repository for documenting my cloud and infrastructure learning.
+
+I also recovered the repository connection for the Mirror App in Netlify after changing my GitHub username.
+
+## Why This Mattered
+
+Before today, my accounts and projects felt scattered.
+
+The work I completed gave me one central place to organize:
+
+- Notes
+- Labs
+- Diagrams
+- Troubleshooting
+- Scripts
+- Reflections
+
+This does not prove that I already understand cloud engineering, but it creates a system for documenting real progress as I learn.
+
+## What I Learned
+
+I learned that changing a GitHub username can affect external services connected to repository URLs.
+
+I also learned the difference between:
+
+- A GitHub display name
+- A GitHub username
+- A repository
+- A deployment platform
+- A repository connection inside Netlify
+
+I gained practical experience navigating GitHub and Netlify settings instead of only reading about them.
+
+## What Was Difficult
+
+At first, I was not sure whether the Mirror App was hosted through Vercel or Netlify.
+
+I also did not understand how GitHub creates folders. I learned that Git does not store empty folders, so a file such as `README.md` must exist inside the folder.
+
+## What I Still Need to Understand
+
+I still need to learn:
+
+- How Git works locally
+- How commits and branches work
+- How deployment platforms build applications
+- How Netlify Functions work
+- How environment variables are managed
+- How to test an application before redeploying it
+
+## What I Handled Well
+
+I stayed patient and worked through the setup one step at a time.
+
+I did not delete the existing project when I could not immediately find the website. Instead, I checked the repository structure, identified Netlify as the likely platform, and reconnected the project.
+
+## Next Step
+
+My next step is to complete a small beginner lab that uses Git locally and document the full process.
+
+I want to understand the commands I use rather than only copying them.
